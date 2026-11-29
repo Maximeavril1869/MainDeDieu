@@ -1,5 +1,13 @@
 # Carnet de bord
 
+## 2026-11-29 — v1.1.0 : nouvelle identité visuelle « Minuit » (mode sombre)
+
+- Palette A : fond #0F1115, surfaces #1A1D24 / #232733, bordures #2C313C, texte #E8EAF0, texte secondaire #8B93A7, accent #7C9CFF.
+- Polices : Optima (titres), police système (texte) (polices système d'iOS, aucune police chargée depuis le réseau : l'app reste locale et hors ligne).
+- Couleurs : jetons dans `css/tokens.css` (`--bg`, `--surface`, `--text`, `--accent`…).
+- Version affichée sur l'écran d'accueil (`v1.1.0`) : elle n'était affichée nulle part. Cache `mdd-v3`.
+- Vérifié par captures navigateur (390×844, mode sombre) : aucune erreur de script. Rendu réel sur iPhone / iPad Pro à valider par l'auteur.
+
 ## 2026-11-17 : planète 3D
 
 - Retour : la planète 2D était trop petite et peu lisible.

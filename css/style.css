@@ -110,3 +110,7 @@ details.el ul { margin: 0; padding: 0 var(--space-4) var(--space-3) 48px; color:
 main.bigscene .scene { flex: 1 1 auto; }
 main.bigscene .bench { display: none; }
 .scene canvas { outline: none; }
+
+/* Identité visuelle Minuit (v1.1.0) */
+.home .ver { color: var(--text-muted); font-size: var(--fs-xs); margin: 0; }
+h1, h2, h3 { font-family: "Optima", "Avenir Next", system-ui, sans-serif; }

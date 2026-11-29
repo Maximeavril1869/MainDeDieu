@@ -62,3 +62,19 @@ Accueil (choix du mode), Atelier (fusion), Planète (scène + atelier), Livre de
 - Mise à jour : `scene3d.update(trouvés, nouveaux)` depuis `app.js`. La scène est détruite et recréée au changement de mode ou à la réinitialisation.
 - Si WebGL n'est pas disponible, `app.js` affiche la scène 2D (`planet.js`).
 - Après modification de `src/planet3d.js` : `npm run build`, puis incrémenter `VERSION` dans `sw.js`.
+
+## Identité visuelle (v1.1.0, 2026-11-29)
+
+Palette « Minuit » (mode sombre uniquement, iPhone et iPad Pro toujours en sombre).
+
+| Rôle | Valeur |
+|---|---|
+| Fond | #0F1115 |
+| Surfaces | #1A1D24 / #232733 |
+| Bordures | #2C313C |
+| Texte | #E8EAF0 |
+| Texte secondaire | #8B93A7 |
+| Accent | #7C9CFF |
+
+Emplacement : jetons dans `css/tokens.css` (`--bg`, `--surface`, `--text`, `--accent`…).
+Polices : Optima (titres), police système (texte) (système iOS, rien n'est chargé depuis le réseau).
