@@ -78,3 +78,7 @@ Palette « Minuit » (mode sombre uniquement, iPhone et iPad Pro toujours en som
 
 Emplacement : jetons dans `css/tokens.css` (`--bg`, `--surface`, `--text`, `--accent`…).
 Polices : Optima (titres), police système (texte) (système iOS, rien n'est chargé depuis le réseau).
+
+## Cache partagé entre applications
+
+Toutes les applications du compte partagent la même origine GitHub Pages. `sw.js` ne doit donc effacer que ses propres anciens caches (préfixe `mdd-v`), jamais ceux des autres.
