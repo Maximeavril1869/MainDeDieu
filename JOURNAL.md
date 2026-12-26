@@ -1,5 +1,9 @@
 # Carnet de bord
 
+## 2026-12-26 — 1.1.2 : plus de zoom au double appui
+
+- Correction : un double appui zoomait l’écran sur iPhone. `touch-action: manipulation` posé sur tous les éléments, et garde sur `touchend` (le second appui est rejoué en clic).
+
 ## 2026-12-23 — v1.1.1 : correction du cache hors ligne
 
 1. Cause : tous les jeux partagent la même adresse GitHub Pages, donc le même espace de caches. À l'activation, `sw.js` effaçait tous les caches sauf le sien, y compris ceux des autres applications, qui ne s'ouvraient alors plus hors ligne.

@@ -67,7 +67,7 @@
     return '<main class="home"><div><h1>MainDeDieu</h1><p class="sub">Mélange les éléments, découvre-les tous.</p></div>' +
       '<div class="modes">' + card('classique') + card('planete') + '</div>' +
       '<div class="homebtns"><button class="btn" data-act="go" data-to="reglages">⚙️ Réglages</button></div>' +
-      '<p class="ver">v1.1.1</p></main>';
+      '<p class="ver">v1.1.2</p></main>';
   }
 
   function slotHtml(id, which) {
